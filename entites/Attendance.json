@@ -1,0 +1,45 @@
+{
+  "name": "Attendance",
+  "type": "object",
+  "properties": {
+    "volunteer_id": {
+      "type": "string",
+      "description": "ID of the volunteer"
+    },
+    "volunteer_roll_number": {
+      "type": "string",
+      "description": "Roll number of the volunteer"
+    },
+    "volunteer_name": {
+      "type": "string",
+      "description": "Name of the volunteer (denormalized for quick display)"
+    },
+    "event_id": {
+      "type": "string",
+      "description": "ID of the event"
+    },
+    "arrival_time": {
+      "type": "string",
+      "description": "Time the volunteer arrived"
+    },
+    "attendance_status": {
+      "type": "string",
+      "enum": [
+        "present",
+        "absent"
+      ],
+      "default": "present",
+      "description": "Whether volunteer was present or absent"
+    },
+    "work_rating": {
+      "type": "number",
+      "description": "Work rating 0-3"
+    }
+  },
+  "required": [
+    "volunteer_id",
+    "volunteer_roll_number",
+    "event_id",
+    "attendance_status"
+  ]
+}

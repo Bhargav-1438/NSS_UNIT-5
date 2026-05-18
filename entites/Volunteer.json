@@ -1,0 +1,152 @@
+{
+  "name": "Volunteer",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name of the volunteer"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "description": "Gender"
+    },
+    "roll_number": {
+      "type": "string",
+      "description": "Unique roll number identifier"
+    },
+    "year": {
+      "type": "string",
+      "enum": [
+        "1st",
+        "2nd",
+        "3rd"
+      ],
+      "description": "Academic year"
+    },
+    "branch": {
+      "type": "string",
+      "description": "Department/Branch"
+    },
+    "section": {
+      "type": "string",
+      "description": "Section (A, B, C etc.)"
+    },
+    "blood_group": {
+      "type": "string",
+      "enum": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "AB+",
+        "AB-",
+        "O+",
+        "O-"
+      ],
+      "description": "Blood group"
+    },
+    "interested_for_blood_donation": {
+      "type": "string",
+      "enum": [
+        "YES",
+        "NO"
+      ],
+      "default": "NO",
+      "description": "Willing to donate blood"
+    },
+    "reservation_category": {
+      "type": "string",
+      "enum": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS",
+        "Other"
+      ],
+      "description": "Reservation category"
+    },
+    "contact_number": {
+      "type": "string",
+      "description": "Primary contact number"
+    },
+    "email_id": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "residential_address": {
+      "type": "string",
+      "description": "Current residential address"
+    },
+    "aadhaar_number": {
+      "type": "string",
+      "description": "Aadhaar number (optional)"
+    },
+    "nss_joining_year": {
+      "type": "string",
+      "description": "Year of joining NSS"
+    },
+    "tshirt_size": {
+      "type": "string",
+      "enum": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "T-shirt size"
+    },
+    "father_or_guardian_name": {
+      "type": "string",
+      "description": "Father or guardian name"
+    },
+    "father_occupation": {
+      "type": "string",
+      "description": "Father/guardian occupation"
+    },
+    "parents_address": {
+      "type": "string",
+      "description": "Parents/guardian address"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "removed"
+      ],
+      "default": "active",
+      "description": "Volunteer status"
+    },
+    "total_events_attended": {
+      "type": "number",
+      "default": 0,
+      "description": "Auto-calculated total events attended"
+    },
+    "average_work_rating": {
+      "type": "number",
+      "default": 0,
+      "description": "Auto-calculated average work rating (0-3)"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Legacy phone field"
+    },
+    "email": {
+      "type": "string",
+      "description": "Legacy email field"
+    }
+  },
+  "required": [
+    "name",
+    "roll_number",
+    "year",
+    "branch"
+  ]
+}

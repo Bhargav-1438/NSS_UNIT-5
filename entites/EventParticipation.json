@@ -1,0 +1,54 @@
+{
+  "name": "EventParticipation",
+  "type": "object",
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "description": "ID of the event"
+    },
+    "volunteer_id": {
+      "type": "string",
+      "description": "ID of the volunteer"
+    },
+    "volunteer_roll_number": {
+      "type": "string",
+      "description": "Roll number of the volunteer"
+    },
+    "volunteer_name": {
+      "type": "string",
+      "description": "Name of the volunteer"
+    },
+    "registration_status": {
+      "type": "string",
+      "enum": [
+        "Interested",
+        "Confirmed",
+        "Withdrawn",
+        "Rejected"
+      ],
+      "default": "Interested",
+      "description": "Volunteer's participation status for this event"
+    },
+    "attendance_status": {
+      "type": "string",
+      "enum": [
+        "Present",
+        "Absent"
+      ],
+      "description": "Attendance status \u2014 only applicable for Confirmed volunteers"
+    },
+    "arrival_time": {
+      "type": "string",
+      "description": "Arrival time (HH:MM)"
+    },
+    "work_rating": {
+      "type": "number",
+      "description": "Work rating 0-3 (0=No work, 1=Just present, 2=Normal, 3=Excellent)"
+    }
+  },
+  "required": [
+    "event_id",
+    "volunteer_id",
+    "registration_status"
+  ]
+}

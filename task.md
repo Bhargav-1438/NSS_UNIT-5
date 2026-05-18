@@ -1,0 +1,10 @@
+- `[x]` 1. Generate Supabase Schema (`supabase_schema.sql`)
+- `[x]` 2. Install Dependencies (`@supabase/supabase-js`, `papaparse`, `xlsx`)
+- `[x]` 3. Setup Supabase Client (`src/api/supabaseClient.js`)
+- `[x]` 4. Remove Base44 Dependencies and Configs
+- `[x]` 5. Migrate Authentication (Admin & Volunteer)
+- `[x]` 6. Migrate Volunteer CRUD
+- `[x]` 7. Migrate Event & Attendance CRUD
+- `[x]` 8. Migrate Storage & Photos
+- `[ ]` 9. Verify functionality
+- `[x]` 10. Update `PROJECT_STATUS.md`

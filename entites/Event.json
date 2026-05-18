@@ -1,0 +1,68 @@
+{
+  "name": "Event",
+  "type": "object",
+  "properties": {
+    "event_name": {
+      "type": "string",
+      "description": "Name of the event"
+    },
+    "event_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the event"
+    },
+    "event_location": {
+      "type": "string",
+      "description": "Location of the event"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about the event"
+    },
+    "photos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of photo URLs for the event",
+      "default": []
+    },
+    "event_status": {
+      "type": "string",
+      "enum": [
+        "Upcoming",
+        "Completed",
+        "Not Held"
+      ],
+      "default": "Upcoming",
+      "description": "Current status of the event"
+    },
+    "required_volunteers_count": {
+      "type": "number",
+      "description": "Number of volunteers required for this event",
+      "default": 0
+    }
+  },
+  "required": [
+    "event_name",
+    "event_date"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": true,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
